@@ -10,11 +10,11 @@
 class AppleNotesToPdf < Formula
   desc "Export Apple Notes to PDF, Markdown, HTML locally (no cloud)"
   homepage "https://github.com/Pitchfork-and-Torch/Apple-Notes-to-PDF"
-  url "https://github.com/Pitchfork-and-Torch/Apple-Notes-to-PDF/archive/refs/tags/v7.1.1.tar.gz"
+  url "https://github.com/Pitchfork-and-Torch/Apple-Notes-to-PDF/archive/refs/tags/v7.1.4.tar.gz"
   # Update sha256 when publishing the tag:
   sha256 "REPLACE_WITH_TARBALL_SHA256"
   license "MIT"
-  version "7.1.1"
+  version "7.1.4"
 
   depends_on :macos
 
@@ -35,7 +35,7 @@ class AppleNotesToPdf < Formula
   end
 
   test do
-    assert_match "7.1.1", shell_output("#{bin}/apple-notes-to-pdf --version")
+    assert_match "7.1.4", shell_output("#{bin}/apple-notes-to-pdf --version")
     assert_match "Usage", shell_output("#{bin}/apple-notes-to-pdf --help")
   end
 end

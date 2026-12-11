@@ -2,10 +2,10 @@
 
 **Export Apple Notes to PDF, Markdown, HTML, and plain text on macOS - fully local, no cloud upload.**
 
-[![Live](https://img.shields.io/badge/docs-github.io-111111)](https://pitchfork-and-torch.github.io/Apple-Notes-to-PDF/)
+[![Docs](https://img.shields.io/badge/docs-landing-111111)](docs/index.html)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![macOS](https://img.shields.io/badge/macOS-12%2B-black)](https://github.com/Pitchfork-and-Torch/Apple-Notes-to-PDF)
-[![Version](https://img.shields.io/badge/version-7.1.3-informational)](VERSION)
+[![Version](https://img.shields.io/badge/version-7.1.4-informational)](VERSION)
 [![Privacy](https://img.shields.io/badge/privacy-100%25%20local-success)](SECURITY.md)
 
 **Features infographic:** [SVG](docs/launch/features-infographic.svg) · [PNG](docs/launch/features-infographic.png)
@@ -123,6 +123,16 @@ chmod +x export-apple-notes.sh export-apple-notes.command
 
 **Requirements:** macOS 12+, Notes.app, `zsh` (default on modern macOS).
 
+## Tests
+
+These checks do not need Notes.app. From the repository root:
+
+```bash
+node tests/html-to-markdown.test.js
+node tests/path-utils.test.js
+node tests/export-receipt.test.js
+```
+
 ---
 
 ## Why this exists
@@ -161,7 +171,7 @@ We aim to be the **best free local** option: privacy-first, multi-format, hierar
 | Locked notes missing | Unlock in Notes.app, or accept entries in `skipped.json` |
 | PDF looks sparse | Open `master.html` in Safari → **File → Print → Save as PDF** |
 | Huge libraries | Start with `--limit 20`, then `--folder`, then full run; use `--incremental` next time |
-| Wrong version string | `cat VERSION` and `./export-apple-notes.sh --version` should both show **7.1.3** |
+| Wrong version string | `cat VERSION` and `./export-apple-notes.sh --version` should both show **7.1.4** |
 
 ---
 

@@ -1,5 +1,18 @@
 # Changelog
 
+## [7.1.4] - 2026-12-10 - List line breaks
+
+### Fixed
+- A line break, or a second paragraph, inside one list item stays on its own line in Markdown. Those lines no longer glue into a single word.
+- Bullet lists and numbered lists both keep that break. Nested numbered lists still number from the inside.
+- The docs page keeps its section links on a narrow screen. Download buttons use a darker blue so the white label stays readable.
+- The social preview image the docs page already named is now in the site folder.
+
+### Docs
+- Version stamps, the Homebrew formula version, and the translated README version lines now say 7.1.4.
+- Spanish README: the English word "hierarchy" is now "jerarquía".
+- The README docs badge opens the landing page in this repository.
+
 ## [7.1.3] - 2026-10-15 - Numbered lists
 
 ### Fixed

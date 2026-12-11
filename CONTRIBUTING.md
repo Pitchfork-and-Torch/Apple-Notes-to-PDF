@@ -23,6 +23,8 @@ Unit tests (Node, no Notes.app):
 
 ```bash
 node tests/html-to-markdown.test.js
+node tests/path-utils.test.js
+node tests/export-receipt.test.js
 ```
 
 ## Project layout
