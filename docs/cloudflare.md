@@ -27,6 +27,7 @@ Works natively on **Cloudflare Pages**. For GitHub Pages, CSP may need meta tags
 - [x] Static HTML/CSS/JS only (no runtime framework)
 - [x] Inline-critical avoided; single small CSS
 - [x] SVG favicon
+- [x] Social preview image at `og.png` (1200x630)
 - [x] No third-party analytics by default
 - [x] `robots.txt` + `sitemap.xml`
 - [x] JSON-LD: SoftwareApplication, FAQPage, HowTo, Organization

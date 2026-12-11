@@ -29,7 +29,7 @@ CLI_NAME="${0:t}"
 if [[ -f "$SCRIPT_DIR/VERSION" ]]; then
   VERSION="$(tr -d ' \r\n' < "$SCRIPT_DIR/VERSION")"
 else
-  VERSION="7.1.3"
+  VERSION="7.1.4"
 fi
 
 RENDER_SCRIPT="$SCRIPT_DIR/render-note-to-pdf.applescript"

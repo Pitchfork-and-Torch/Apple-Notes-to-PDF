@@ -43,7 +43,9 @@ Locked notes: catch Automation errors, skip with warning, list in `skipped.json`
 Apple_Notes_Export_YYYY-MM-DD/
   index.json                 # full metadata index
   manifest.json              # run options + counts + version
+  export-receipt.json        # counts, formats, dry_run, ok
   skipped.json               # locked / failed notes
+  write-failures.json        # paths that did not land on disk
   master.html                # searchable archive + TOC + dark mode
   Apple_Notes_Master.pdf     # master PDF from master HTML
   notes.txt                  # concatenated plaintext

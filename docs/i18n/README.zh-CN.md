@@ -1,8 +1,8 @@
-﻿# Apple Notes to PDF
+# Apple Notes to PDF
 
 **在 macOS 上将苹果备忘录导出为 PDF、Markdown 与 HTML - 完全本地，无云端上传。**
 
-版本 **7.0.0** · MIT · [English README](../../README.md)
+版本 **7.1.4** · MIT · [English README](../../README.md)
 
 ## 快速开始
 ```bash

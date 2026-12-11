@@ -43,6 +43,13 @@ body {
 
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
 a:hover { color: var(--accent-2); }
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 3px;
+}
 
 .wrap { width: min(1100px, calc(100% - 2rem)); margin: 0 auto; }
 .center { text-align: center; }
@@ -71,11 +78,11 @@ a:hover { color: var(--accent-2); }
 .header-tools { display: flex; gap: 0.5rem; align-items: center; }
 #lang {
   background: var(--card); color: var(--fg); border: 1px solid var(--border);
-  border-radius: 8px; padding: 0.35rem 0.5rem;
+  border-radius: 8px; padding: 0.35rem 0.5rem; min-height: 2.75rem;
 }
 .icon-btn {
   border: 1px solid var(--border); background: var(--card); color: var(--fg);
-  border-radius: 8px; width: 2.2rem; height: 2.2rem; cursor: pointer;
+  border-radius: 8px; width: 2.75rem; height: 2.75rem; cursor: pointer;
 }
 
 .hero { padding: 4rem 0 3rem; }
@@ -97,11 +104,11 @@ a:hover { color: var(--accent-2); }
 .btn {
   display: inline-flex; align-items: center; justify-content: center;
   border-radius: 10px; padding: 0.7rem 1.1rem; font-weight: 600; text-decoration: none;
-  border: 1px solid transparent; cursor: pointer;
+  border: 1px solid transparent; cursor: pointer; min-height: 44px;
 }
-.btn-sm { padding: 0.4rem 0.75rem; font-size: 0.9rem; }
-.btn-primary { background: linear-gradient(135deg, var(--accent), #7c5cff); color: #fff; }
-.btn-primary:hover { color: #fff; filter: brightness(1.05); }
+.btn-sm { padding: 0.4rem 0.75rem; font-size: 0.9rem; min-height: 36px; }
+.btn-primary { background: #1e40af; color: #fff; }
+.btn-primary:hover { background: #1d4ed8; color: #fff; }
 .btn-ghost { background: transparent; border-color: var(--border); color: var(--fg); }
 
 .hero-card .fake-window {
@@ -168,7 +175,13 @@ details p { color: var(--muted); margin: 0.6rem 0 0; }
 
 @media (max-width: 900px) {
   .hero-grid, .grid.features { grid-template-columns: 1fr 1fr; }
-  .nav { display: none; }
+  .header-inner { flex-wrap: wrap; row-gap: 0.35rem; }
+  .nav {
+    flex-basis: 100%;
+    order: 3;
+    gap: 0.75rem 1rem;
+    padding-bottom: 0.75rem;
+  }
 }
 @media (max-width: 640px) {
   .hero-grid, .grid.features { grid-template-columns: 1fr; }

@@ -1,8 +1,8 @@
-﻿# Apple Notes to PDF
+# Apple Notes to PDF
 
 **Exportieren Sie Apple Notes nach PDF, Markdown und HTML unter macOS - 100 % lokal, kein Cloud-Upload.**
 
-Version **7.0.0** · MIT · [English README](../../README.md)
+Version **7.1.4** · MIT · [English README](../../README.md)
 
 ## Schnellstart
 ```bash

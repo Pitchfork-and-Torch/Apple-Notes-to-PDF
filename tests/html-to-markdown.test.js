@@ -91,4 +91,26 @@ test("bold inside a numbered item", () => {
   assert.ok(md.includes("1. **Hi**"));
 });
 
+test("line break inside a bullet stays two lines", () => {
+  const md = api.htmlToMarkdown("<ul><li>Line one<br>Line two</li></ul>", {});
+  assert.ok(md.includes("- Line one\n  Line two"));
+  assert.ok(!md.includes("Line oneLine two"));
+});
+
+test("block lines inside a numbered item stay apart", () => {
+  const md = api.htmlToMarkdown(
+    "<ol><li><div>First</div><div>Second</div></li><li>Next</li></ol>",
+    {}
+  );
+  assert.ok(md.includes("1. First\n   Second"));
+  assert.ok(md.includes("2. Next"));
+  assert.ok(!md.includes("FirstSecond"));
+});
+
+test("paragraphs inside a numbered item stay apart", () => {
+  const md = api.htmlToMarkdown('<ol start="3"><li><p>Alpha</p><p>Beta</p></li></ol>', {});
+  assert.ok(md.includes("3. Alpha\n   Beta"));
+  assert.ok(!md.includes("AlphaBeta"));
+});
+
 if (!process.exitCode) console.log("All html-to-markdown tests passed.");

@@ -11,7 +11,7 @@
   </defs>
   <rect width="1200" height="675" fill="url(#bg)"/>
   <text x="60" y="70" fill="#e8eefc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="700">Apple Notes → Local Freedom</text>
-  <text x="60" y="110" fill="#9aa8c7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18">v7.1.3 Numbered lists - 100% on your Mac</text>
+  <text x="60" y="110" fill="#9aa8c7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18">v7.1.4 List items keep line breaks - 100% on your Mac</text>
 
   <!-- Left -->
   <rect x="60" y="160" width="300" height="360" rx="20" fill="#151d2e" stroke="#243049"/>
